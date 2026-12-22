@@ -1,0 +1,21 @@
+# Configuration locale et informations sensibles
+.env
+.env.*
+!.env.example
+
+# Configuration PyCharm
+.idea/
+
+# Environnement virtuel Python
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+
+# Anciens scripts
+old/
+
+# Données Alma
+ALMA_BIB_BKP_20250731/
